@@ -16,7 +16,3 @@ I build things that ship. Mobile apps, SaaS products, and AI-powered tools — m
 ## 🛠 Stack
 
 `React Native` `Expo` `Next.js` `TypeScript` `Supabase` `NativeWind` `Node.js` `Python` `ServiceNow`
-
-## 📫 Connect
-
-[![X](https://img.shields.io/badge/-@lagosboyeth-000?style=flat&logo=x)](https://x.com/lagosboyeth)
